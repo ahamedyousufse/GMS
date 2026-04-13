@@ -1,0 +1,28 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.14.36811.4
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "GreenLifeManagementSystem", "GreenLifeManagementSystem\GreenLifeManagementSystem.csproj", "{D61BEF7B-0B1C-4702-838D-5A981149CEED}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		GMS|Any CPU = GMS|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{D61BEF7B-0B1C-4702-838D-5A981149CEED}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{D61BEF7B-0B1C-4702-838D-5A981149CEED}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{D61BEF7B-0B1C-4702-838D-5A981149CEED}.GMS|Any CPU.ActiveCfg = GMS|Any CPU
+		{D61BEF7B-0B1C-4702-838D-5A981149CEED}.GMS|Any CPU.Build.0 = GMS|Any CPU
+		{D61BEF7B-0B1C-4702-838D-5A981149CEED}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{D61BEF7B-0B1C-4702-838D-5A981149CEED}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {01146529-257D-49A3-8BB4-92C0E2BC0B22}
+	EndGlobalSection
+EndGlobal
